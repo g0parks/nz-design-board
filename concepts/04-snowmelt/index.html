@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="en" data-concept="04" data-logo-default="evolved" data-season="winter">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Now &amp; Zen Massage Park City — Concept 04: Snowmelt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --snow:#F7F7F3;        /* page */
+    --wool:#ECE5D8;        /* oatmeal bands */
+    --fog:#BFCDD4;         /* photo placeholder fills */
+    --fog-soft:#DCE4E7;    /* lighter fog fill */
+    --slate:#476270;       /* links (5.2:1 on wool, 6.0:1 on snow) */
+    --lichen:#8E9A6E;      /* decorative accent: enso, markers, contour */
+    --lichen-ink:#5C6844;  /* CTA fill (white text 6.0:1) */
+    --lichen-deep:#4E5A38; /* CTA hover */
+    --ink:#26333A;         /* text */
+    --muted:#56636A;       /* secondary text (5.0:1 on wool) */
+    --line:#C9CFCD;        /* hairlines */
+    --line-strong:#9AA6A8;
+    --serif:"Instrument Serif", "Iowan Old Style", Georgia, serif;
+    --sans:"Manrope", "Avenir Next", "Segoe UI", sans-serif;
+    --pad:clamp(20px,5vw,72px);
+    --max:1280px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--snow);color:var(--ink);font:400 17px/1.65 var(--sans);overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:var(--slate);text-underline-offset:3px;text-decoration-thickness:1px}
+  a:hover{color:var(--ink)}
+  :focus-visible{outline:2px solid var(--slate);outline-offset:3px;border-radius:2px}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;letter-spacing:-.01em;margin:0}
+  h1 em,h2 em,h3 em{font-style:italic}
+  p{margin:0 0 1em;text-wrap:pretty}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+  .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2.2vw,32px)}
+  .eyebrow{font:600 12px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+  .draft{color:var(--muted);font-style:normal;font-size:.92em;opacity:.95}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 14px;z-index:100}
+  .skip:focus{top:12px;color:#fff}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;
+       font:600 15px/1 var(--sans);text-decoration:none;border:1px solid transparent;transition:background .2s,color .2s,border-color .2s;white-space:nowrap}
+  .btn-primary{background:var(--lichen-ink);color:#fff}
+  .btn-primary:hover{background:var(--lichen-deep);color:#fff}
+  .btn-quiet{border-color:var(--line-strong);color:var(--ink);background:transparent}
+  .btn-quiet:hover{border-color:var(--ink);color:var(--ink)}
+  .soon{display:inline-block;font:600 10px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
+        border:1px solid var(--line);border-radius:999px;padding:4px 7px;margin-left:6px;vertical-align:2px}
+  .textlink{font-weight:600;color:var(--slate)}
+
+  /* Logo */
+  .logo{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink)}
+  .logo-evolved{display:inline-flex;align-items:center;gap:12px}
+  .enso{width:40px;height:39px;flex:none;background:var(--lichen);
+        -webkit-mask:url(../../shared/brand/enso-mask.png) center/contain no-repeat;mask:url(../../shared/brand/enso-mask.png) center/contain no-repeat}
+  .wordmark{display:flex;flex-direction:column;line-height:1}
+  .wordmark b{font:400 27px/1 var(--serif);letter-spacing:-.005em;color:var(--ink)}
+  .wordmark small{font:600 9.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+  .logo-original img{height:44px;width:auto}
+
+  /* Header */
+  .site-header{position:sticky;top:0;z-index:40;background:rgba(247,247,243,.97);border-bottom:1px solid var(--line)}
+  .site-header .wrap{display:flex;align-items:center;gap:28px;min-height:78px}
+  .nav{display:flex;gap:26px;margin-left:auto}
+  .nav a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;padding:6px 0;border-bottom:1px solid transparent}
+  .nav a:hover{border-bottom-color:var(--ink)}
+  .head-cta{display:flex;align-items:center;gap:14px;padding-left:24px;border-left:1px solid var(--line)}
+  .head-cta .num{font-size:14.5px;font-weight:600;color:var(--ink);text-decoration:none}
+  .head-cta .btn{min-height:42px;padding:0 18px;font-size:14px}
+  .menu-btn{display:none;margin-left:auto;background:none;border:1px solid var(--line-strong);border-radius:999px;min-height:44px;padding:0 18px;
+            font:600 14px/1 var(--sans);color:var(--ink);cursor:pointer}
+  .mobile-nav{display:none}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;padding:clamp(40px,6vw,88px) 0 0}
+  .contour{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+  .contour path{fill:none;stroke-linecap:round}
+  .contour .c1{stroke:var(--fog);stroke-width:1.4}
+  .contour .c2{stroke:var(--lichen);stroke-width:1;opacity:.35}
+  .contour g{animation:drift 48s ease-in-out infinite alternate}
+  @keyframes drift{from{transform:translate3d(-24px,0,0)}to{transform:translate3d(24px,-10px,0)}}
+  .hero .grid{position:relative;z-index:1;align-items:end}
+  .hero-copy{grid-column:1 / span 7;padding-bottom:clamp(8px,2vw,24px)}
+  .hero h1{font-size:clamp(58px,8vw,124px);line-height:.92;letter-spacing:-.025em;margin:0 0 34px}
+  .hero h1 em{color:var(--slate)}
+  .hero h1 .l{display:block;white-space:nowrap}
+  .hero .lead{font-size:clamp(18px,1.6vw,21px);line-height:1.55;max-width:34em;margin-bottom:34px}
+  .actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+  .hero .phone-line{margin:22px 0 0;font-size:15px;color:var(--muted)}
+  .hero .phone-line a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid var(--line-strong)}
+  .hero-photo{grid-column:8 / span 5}
+  .season{display:inline-flex;align-items:center;gap:12px;margin:0 0 30px}
+  .season-label{font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .seg{display:inline-flex;border:1px solid var(--line-strong);border-radius:999px;padding:3px}
+  .seg button{all:unset;cursor:pointer;font:600 13px/1 var(--sans);color:var(--muted);padding:0 16px;min-height:36px;display:inline-flex;align-items:center;border-radius:999px}
+  .seg button[aria-pressed="true"]{background:var(--ink);color:var(--snow)}
+  .seg button:focus-visible{outline:2px solid var(--slate);outline-offset:2px}
+  .hero-eyebrow{min-height:1.4em}
+  .facts{position:relative;z-index:1;margin-top:clamp(56px,7vw,96px);border-top:1px solid var(--line)}
+  .facts ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr)}
+  .facts li{padding:22px 24px 26px 0;font-size:15px;color:var(--muted)}
+  .facts li + li{padding-left:24px;border-left:1px solid var(--line)}
+  .facts strong{display:block;font:400 24px/1.1 var(--serif);color:var(--ink);margin-bottom:4px}
+
+  /* Photo placeholders */
+  .ph{position:relative;margin:0;background:var(--fog);color:var(--ink);display:flex;flex-direction:column;justify-content:flex-end;
+      padding:18px;overflow:hidden}
+  .ph::before{content:"";position:absolute;inset:10px;border:1px solid rgba(38,51,58,.16);pointer-events:none}
+  .ph.soft{background:var(--fog-soft)}
+  .ph.wool{background:#E2D9C8}
+  .ph figcaption{position:relative;font-size:13px;line-height:1.45;max-width:30em}
+  .ph .tag{display:block;font:600 11px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+  .ph .ratio{position:absolute;top:18px;right:18px;font:600 11px/1 var(--sans);letter-spacing:.1em;color:var(--ink);opacity:.7}
+  .r-3x4{aspect-ratio:3/4}.r-4x5{aspect-ratio:4/5}.r-4x3{aspect-ratio:4/3}.r-3x2{aspect-ratio:3/2}.r-1x1{aspect-ratio:1/1}.r-16x9{aspect-ratio:16/9}
+
+  /* Sections */
+  section{scroll-margin-top:90px}
+  .band{background:var(--wool)}
+  .sec{padding:clamp(72px,10vw,140px) 0}
+  .sec-head{grid-column:1 / span 7;margin-bottom:clamp(36px,5vw,64px)}
+  .sec-head h2{font-size:clamp(40px,5vw,72px)}
+  .sec-head p.sub{margin:18px 0 0;color:var(--muted);max-width:36em}
+
+  /* Seasonal feature */
+  .feature{padding-top:clamp(64px,8vw,112px);padding-bottom:clamp(56px,7vw,96px)}
+  .feature .label{grid-column:1 / span 3}
+  .feature .body{grid-column:4 / span 6}
+  .feature .side{grid-column:10 / span 3;align-self:end}
+  .feature h2{font-size:clamp(40px,4.6vw,66px);margin-bottom:22px}
+  .feature .body p{font-size:18.5px;max-width:30em}
+  .feature .side p{font-size:15px;color:var(--muted);margin:14px 0 0}
+  [hidden]{display:none!important}
+
+  /* After the mountain sequence */
+  .after{margin-top:clamp(64px,8vw,104px);padding-top:clamp(36px,4vw,52px);border-top:1px solid var(--line-strong)}
+  .after-title{grid-column:1 / span 3}
+  .after-title h3{font-size:clamp(32px,3.2vw,46px);font-style:italic;color:var(--ink)}
+  .steps{grid-column:4 / span 9;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px;position:relative}
+  .steps::before{content:"";position:absolute;left:0;right:0;top:6px;height:1px;background:var(--line-strong)}
+  .steps li{position:relative;padding-top:34px}
+  .steps li::before{content:"";position:absolute;left:0;top:0;width:13px;height:13px;border-radius:50%;background:var(--wool);border:1px solid var(--lichen-ink)}
+  .steps li:last-child::before{background:var(--lichen)}
+  .steps .n{font:600 11px/1 var(--sans);letter-spacing:.14em;color:var(--muted);display:block;margin-bottom:10px}
+  .steps h4{font:400 26px/1.1 var(--serif);margin:0 0 10px}
+  .steps p{font-size:15px;line-height:1.55;color:var(--ink);margin:0 0 6px}
+  .steps a{font-weight:600}
+
+  /* Three ways */
+  .ways{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2.2vw,32px)}
+  .way-main{grid-column:1 / span 7;display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,2.4vw,32px);align-items:start}
+  .way-side{grid-column:9 / span 4;display:flex;flex-direction:column}
+  .way h3{font-size:clamp(30px,2.8vw,40px);margin-bottom:14px}
+  .way .k{font:600 12px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;display:block}
+  .way p{font-size:16px}
+  .way .from{font-size:15px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;margin-top:6px}
+  .way .from b{color:var(--ink);font-weight:600}
+  .way-side .way{padding:0 0 32px}
+  .way-side .way + .way{padding-top:32px;border-top:1px solid var(--line)}
+  .way .trust{font:italic 400 24px/1.25 var(--serif);color:var(--ink);margin:6px 0 18px;padding-left:18px;border-left:1px solid var(--lichen)}
+  .area{font-size:15px;color:var(--muted)}
+
+  /* Treatments strip */
+  .strip-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:clamp(32px,4vw,52px)}
+  .strip-head h2{font-size:clamp(40px,5vw,72px)}
+  .strip-ctrl{display:flex;gap:8px}
+  .strip-ctrl button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line-strong);background:transparent;color:var(--ink);cursor:pointer;
+                     font:400 20px/1 var(--sans);display:inline-flex;align-items:center;justify-content:center}
+  .strip-ctrl button:hover:not(:disabled){border-color:var(--ink)}
+  .strip-ctrl button:disabled{opacity:.35;cursor:default}
+  .strip{display:flex;gap:clamp(16px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--pad);
+         padding:0 var(--pad) 26px;margin:0 calc(-1 * var(--pad));list-style:none;scrollbar-width:thin;scrollbar-color:var(--line-strong) transparent}
+  .strip:focus-visible{outline-offset:-2px}
+  .card{flex:0 0 clamp(270px,24vw,320px);scroll-snap-align:start;display:flex;flex-direction:column}
+  .card .panel{aspect-ratio:4/5;margin-bottom:22px}
+  .card .type{background:var(--wool);display:flex;align-items:flex-end;padding:22px;position:relative}
+  .band .card .type{background:var(--snow)}
+  .card .type span{font:italic 400 clamp(34px,3vw,44px)/1 var(--serif);color:var(--slate)}
+  .card .k{font:600 12px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+  .card h3{font-size:30px;margin-bottom:12px}
+  .card p{font-size:15.5px;line-height:1.6}
+  .card .season-k{color:var(--lichen-ink)}
+  .also{margin-top:28px;padding-top:20px;border-top:1px solid var(--line);font-size:15.5px;color:var(--muted);max-width:60em}
+  .also b{color:var(--ink);font-weight:600}
+
+  /* Pricing */
+  .pricing .sec-head{margin-bottom:40px}
+  .price-wrap{grid-column:1 / -1}
+  table.prices{width:100%;border-collapse:collapse;font-size:16px}
+  .price-note{font-size:14.5px;color:var(--muted);padding-top:22px;max-width:52em;line-height:1.6;margin:0}
+  .prices thead th{font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:right;padding:0 0 16px;border-bottom:1px solid var(--ink)}
+  .prices thead th:first-child{text-align:left}
+  .prices tbody th{text-align:left;font-weight:400;padding:26px 24px 26px 0;vertical-align:top;width:52%}
+  .prices tbody th b{display:block;font:400 30px/1.1 var(--serif);margin-bottom:6px}
+  .prices tbody th span{font-size:15px;color:var(--muted)}
+  .prices td{text-align:right;padding:26px 0;font:400 34px/1 var(--serif);vertical-align:top;white-space:nowrap}
+  .prices td.span{font-size:28px}
+  .prices tbody tr{border-bottom:1px solid var(--line)}
+  .policy{margin-top:10px;font-size:14.5px;color:var(--muted)}
+
+  /* What to expect */
+  .expect .grid{align-items:start}
+  .expect-head{grid-column:1 / span 4}
+  .expect-head h2{font-size:clamp(40px,4.6vw,64px);margin-bottom:22px}
+  .expect-list{grid-column:6 / span 7;list-style:none;margin:0;padding:0;counter-reset:x}
+  .expect-list li{counter-increment:x;display:grid;grid-template-columns:56px 1fr;padding:22px 0;border-top:1px solid var(--line)}
+  .expect-list li:last-child{border-bottom:1px solid var(--line)}
+  .expect-list li::before{content:counter(x,decimal-leading-zero);font:600 12px/2 var(--sans);letter-spacing:.12em;color:var(--muted)}
+  .expect-list p{margin:0}
+  .expect-list li.key p{font:italic 400 26px/1.25 var(--serif)}
+  .expect-photo{margin-top:34px}
+
+  /* Studio + locals */
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px)}
+  .pair h2{font-size:clamp(36px,4vw,58px);margin-bottom:22px}
+  .pair .photos{display:grid;grid-template-columns:1.6fr 1fr;gap:14px;margin-bottom:34px;align-items:end}
+  .pair .portrait{display:grid;grid-template-columns:minmax(0,62%);margin-bottom:34px}
+  .addr{font-size:15.5px;border-top:1px solid var(--line);padding-top:16px;margin-top:8px}
+  .addr span{display:block;color:var(--muted)}
+  blockquote.melissa{margin:0 0 18px;font-size:17px}
+  .sig{font:italic 400 26px/1 var(--serif);color:var(--slate);margin:0}
+  .sig small{display:block;font:500 13px/1.6 var(--sans);font-style:normal;color:var(--muted);margin-top:8px}
+
+  /* Testimonials */
+  .quotes{grid-column:4 / span 9;list-style:none;margin:0;padding:0}
+  .quotes-head{grid-column:1 / span 3}
+  .quotes-head h2{font-size:clamp(36px,4vw,56px)}
+  .quotes li{position:relative;padding:30px 0 30px 64px;border-top:1px solid var(--line)}
+  .quotes li:last-child{border-bottom:1px solid var(--line)}
+  .quotes li::before{content:"\201C";position:absolute;left:0;top:18px;font:400 88px/1 var(--serif);color:var(--lichen)}
+  .quotes blockquote{margin:0 0 10px;font:400 clamp(22px,2.1vw,28px)/1.3 var(--serif);color:var(--ink)}
+  .quotes cite{font-style:normal;font-size:14px;color:var(--muted);letter-spacing:.02em}
+  .reviews-links{margin-top:22px;font-size:14.5px;color:var(--muted)}
+
+  /* Inquiry */
+  .inq-intro{grid-column:1 / span 4}
+  .inq-intro h2{font-size:clamp(40px,4.6vw,64px);margin-bottom:22px}
+  .inq-intro .big-num{display:block;font:400 34px/1.1 var(--serif);color:var(--ink);text-decoration:none;margin:6px 0 4px}
+  .inq-form{grid-column:6 / span 7}
+  form .row{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+  .field{display:flex;flex-direction:column;margin-bottom:26px}
+  .field label,.field legend{font:600 12px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;padding:0}
+  .field .opt{text-transform:none;letter-spacing:0;font-weight:500}
+  .field input,.field select,.field textarea{font:400 17px/1.4 var(--sans);color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--line-strong);
+        border-radius:0;padding:10px 0;min-height:46px;width:100%}
+  .field textarea{min-height:96px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-bottom:2px solid var(--slate);padding-bottom:9px}
+  .field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:none}
+  fieldset.field{border:0;margin:0 0 26px;padding:0;min-width:0}
+  .kinds{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+  .kinds label{all:unset;position:relative}
+  .kinds input{position:absolute;opacity:0;width:1px;height:1px}
+  .kinds span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line-strong);border-radius:999px;font:500 14.5px/1 var(--sans);color:var(--ink);cursor:pointer}
+  .kinds input:checked + span{background:var(--ink);color:var(--snow);border-color:var(--ink)}
+  .kinds input:focus-visible + span{outline:2px solid var(--slate);outline-offset:3px}
+  .submit-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:8px}
+  .submit-row button{cursor:pointer;border:0}
+  .tiny{font-size:14px;color:var(--muted);margin:14px 0 0}
+  .thanks{border-top:1px solid var(--ink);padding-top:28px}
+  .thanks:focus{outline:none}
+  .thanks p.big{font:400 clamp(30px,3.4vw,44px)/1.15 var(--serif);margin-bottom:12px}
+
+  /* Footer */
+  footer{background:var(--ink);color:#E6E9E6;padding:clamp(64px,8vw,104px) 0 40px}
+  footer a{color:#E6E9E6}
+  footer a:hover{color:#fff}
+  footer .grid > div{margin-bottom:32px}
+  .f-brand{grid-column:1 / span 3}
+  .f-col{grid-column:span 2}
+  .f-col.wide{grid-column:span 4}
+  .f-col.contact{grid-column:span 3}
+  footer li{overflow-wrap:anywhere}
+  footer h2{font:600 12px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#AEB8B6;margin:0 0 14px}
+  footer p,footer li{font-size:15px;line-height:1.7;margin:0}
+  footer ul{list-style:none;margin:0;padding:0}
+  footer .logo .wordmark b{color:#F7F7F3}
+  footer .logo .wordmark small{color:#AEB8B6}
+  footer .logo .enso{background:#A7B285}
+  footer .logo-original{background:var(--snow);padding:10px 14px;border-radius:6px;display:inline-block}
+  footer .soon{color:#AEB8B6;border-color:#56636A}
+  .f-base{border-top:1px solid #3E4C53;margin-top:24px;padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13.5px;color:#AEB8B6}
+
+  /* Mobile sticky bar */
+  .sticky-bar{display:none}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:1180px){
+    .nav{gap:18px}
+    .head-cta .num{display:none}
+  }
+  @media (max-width:1024px){
+    .hero-copy{grid-column:1 / span 7}
+    .hero-photo{grid-column:8 / span 5}
+    .feature .label{grid-column:1 / -1}
+    .feature .body{grid-column:1 / span 8}
+    .feature .side{grid-column:9 / span 4}
+    .after-title{grid-column:1 / -1;margin-bottom:28px}
+    .steps{grid-column:1 / -1}
+    .way-main{grid-column:1 / -1}
+    .way-side{grid-column:1 / -1;display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:48px}
+    .way-side .way,.way-side .way + .way{padding:24px 0 0;border-top:1px solid var(--line)}
+    .expect-head{grid-column:1 / -1}
+    .expect-list{grid-column:1 / -1;margin-top:24px}
+    .quotes-head{grid-column:1 / -1;margin-bottom:24px}
+    .quotes{grid-column:1 / -1}
+    .inq-intro{grid-column:1 / -1;margin-bottom:36px}
+    .inq-form{grid-column:1 / -1}
+    .f-brand{grid-column:1 / -1}
+    .f-col,.f-col.wide,.f-col.contact{grid-column:span 4}
+    .sec-head{grid-column:1 / span 10}
+  }
+  @media (max-width:900px){
+    .nav,.head-cta{display:none}
+    .menu-btn{display:inline-flex;align-items:center}
+    .mobile-nav{border-top:1px solid var(--line);background:var(--snow)}
+    .mobile-nav:not([hidden]){display:block}
+    .mobile-nav ul{list-style:none;margin:0;padding:8px var(--pad) 16px}
+    .mobile-nav a{display:flex;align-items:center;min-height:48px;color:var(--ink);text-decoration:none;font-weight:500;border-bottom:1px solid var(--line)}
+  }
+  @media (max-width:760px){
+    body{font-size:16.5px;padding-bottom:76px}
+    .grid{grid-template-columns:minmax(0,1fr)}
+    .grid > *{grid-column:1 / -1 !important}
+    .site-header .wrap{min-height:66px}
+    .enso{width:34px;height:33px}
+    .wordmark b{font-size:24px}
+    .logo-original img{height:38px}
+    .hero{padding-top:40px}
+    .hero h1{font-size:clamp(52px,15vw,72px);margin-bottom:24px}
+    .hero-photo{margin-top:40px}
+    .contour{inset:auto 0 0 0;height:300px}
+    .hero-photo .ph{aspect-ratio:4/5}
+    .season{flex-wrap:wrap}
+    .seg button{min-height:44px}
+    .facts ul{grid-template-columns:1fr}
+    .facts li,.facts li + li{padding:16px 0;border-left:0;border-bottom:1px solid var(--line)}
+    .facts li:last-child{border-bottom:0}
+    .feature .side{margin-top:20px}
+    .steps{grid-template-columns:1fr;gap:0}
+    .steps::before{left:6px;right:auto;top:8px;bottom:8px;width:1px;height:auto}
+    .steps li{padding:0 0 30px 38px}
+    .steps li:last-child{padding-bottom:0}
+    .way-main{grid-template-columns:1fr}
+    .way-side{grid-template-columns:1fr;gap:0;margin-top:40px}
+    .way-side .way + .way{margin-top:28px}
+    .strip-ctrl{display:none}
+    .strip{display:grid;grid-template-columns:1fr;overflow:visible;margin:0;padding:0;gap:44px}
+    .card .panel{aspect-ratio:3/2}
+    .card .type{aspect-ratio:16/7}
+    .pair{grid-template-columns:1fr;gap:72px}
+    table.prices,.prices tbody,.prices tr,.prices th,.prices td{display:block}
+    .prices caption{display:block}
+    .prices thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+    .prices tbody tr{display:grid;grid-template-columns:repeat(3,1fr);padding:22px 0;column-gap:8px}
+    .prices tbody tr:first-child{border-top:1px solid var(--ink)}
+    .prices tbody th{grid-column:1 / -1;width:auto;padding:0 0 14px}
+    .prices td{text-align:left;padding:0;font-size:28px}
+    .prices td::before{content:attr(data-label);display:block;font:600 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+    .prices td.span{grid-column:1 / -1;font-size:26px;white-space:normal}
+    .quotes li{padding-left:44px}
+    .quotes li::before{font-size:64px}
+    form .row{grid-template-columns:1fr}
+    .f-col,.f-col.wide,.f-col.contact{grid-column:1 / -1}
+    .pair .portrait{grid-template-columns:minmax(0,1fr)}
+    .sticky-bar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--snow);
+                border-top:1px solid var(--line-strong);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:8px}
+    .sticky-bar a{min-height:48px;padding:0 10px;font-size:15px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .contour g{animation:none}
+    *{transition:none!important}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Now &amp; Zen Massage — home">
+      <span class="logo-evolved"><span class="enso" aria-hidden="true"></span><span class="wordmark"><b>Now &amp; Zen</b><small>Massage · Park City</small></span></span>
+      <span class="logo-original"><img src="../../shared/brand/logo-horizontal.png" alt="Now &amp; Zen Massage"></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#treatments">Massages &amp; Pricing</a>
+      <a href="#in-room">In-Room</a>
+      <a href="#studio">Studio</a>
+      <a href="#groups">Groups</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="head-cta">
+      <a class="num" href="tel:+14356408439">435-640-8439</a>
+      <a class="btn btn-quiet" href="tel:+14356408439">Call</a>
+      <a class="btn btn-primary" href="sms:+14356408439">Text us</a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Main (mobile)" hidden>
+    <ul>
+      <li><a href="#treatments">Massages &amp; Pricing</a></li>
+      <li><a href="#in-room">In-Room</a></li>
+      <li><a href="#studio">Studio</a></li>
+      <li><a href="#groups">Groups</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="tel:+14356408439">Call 435-640-8439</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <svg class="contour" viewBox="0 0 1440 760" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <g>
+        <path class="c1" d="M-60 640 C 200 590, 380 700, 620 650 S 960 560, 1160 610 S 1400 680, 1520 630"/>
+        <path class="c2" d="M-60 690 C 230 630, 400 750, 650 700 S 980 600, 1180 660 S 1420 720, 1520 680"/>
+      </g>
+    </svg>
+    <div class="wrap">
+      <div class="grid">
+        <div class="hero-copy">
+          <div class="season" role="group" aria-label="Season">
+            <span class="season-label" aria-hidden="true">Season</span>
+            <div class="seg">
+              <button type="button" data-season="winter" aria-pressed="true">Winter</button>
+              <button type="button" data-season="summer" aria-pressed="false">Summer</button>
+            </div>
+          </div>
+          <p class="eyebrow hero-eyebrow" data-for="winter">Winter in Park City · Après-ski massage, in your room or at our studio</p>
+          <p class="eyebrow hero-eyebrow" data-for="summer" hidden><span class="draft">[DRAFT: Summer in Park City · Massage after the trails]</span></p>
+          <h1 id="hero-title"><span class="l">Now &amp; Zen</span> <span class="l"><em>Massage</em></span> <span class="l">Park City</span></h1>
+          <p class="lead">Relax, unwind and treat yourself — at our Prospector Square studio, or in your condo, hotel or home.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="sms:+14356408439">Text 435-640-8439</a>
+            <a class="btn btn-quiet" href="tel:+14356408439">Call</a>
+            <a class="btn btn-quiet" href="#book" title="Online booking coming soon (Vagaro)">Book online <span class="soon">soon</span></a>
+          </div>
+          <p class="phone-line">Last-minute? Text us — we'll do our best to make it happen. <a href="tel:+14356408439">435-640-8439</a></p>
+        </div>
+        <div class="hero-photo">
+          <figure class="ph r-3x4">
+            <span class="ratio">3:4</span>
+            <figcaption><span class="tag">Photo · Condo table at window</span>Portable table with white sheets + folded blanket set up in a Park City ski condo living room; big window onto snowy pines and a ski run; stone fireplace lit. Daylight.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="facts">
+        <ul>
+          <li><strong>In your room</strong>Condo, hotel or home · from $150</li>
+          <li><strong>At the studio</strong>Inside Silver Mountain Sports Club &amp; Spa · from $120</li>
+          <li><strong>Since 2009</strong>Park City locals · 9am–10pm daily</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEASONAL FEATURE + AFTER THE MOUNTAIN -->
+  <section class="band" id="skiers" aria-labelledby="feature-title">
+    <div class="wrap feature">
+      <div class="grid" data-for="winter">
+        <p class="eyebrow label">Winter · Seasonal</p>
+        <div class="body">
+          <h2 id="feature-title">Skiers Performance <em>Massage</em></h2>
+          <p>Massage and stretching for the muscles you ski with: less soreness, more flexibility and faster recovery between ski days. For experts and beginners alike.</p>
+        </div>
+        <div class="side">
+          <a class="btn btn-primary" href="sms:+14356408439">Text to book</a>
+          <p>In your room or at the studio. See <a href="#pricing">pricing</a>.</p>
+        </div>
+      </div>
+      <div class="grid" data-for="summer" hidden>
+        <p class="eyebrow label">Summer · Seasonal</p>
+        <div class="body">
+          <h2>Summer <em>recovery</em></h2>
+          <p class="draft">[DRAFT: Hiking and biking recovery — massage and stretching for the muscles you hike and ride with. Name, copy and availability to confirm with Melissa.]</p>
+        </div>
+        <div class="side">
+          <a class="btn btn-primary" href="sms:+14356408439">Text to book</a>
+          <p>In your room or at the studio. See <a href="#pricing">pricing</a>.</p>
+        </div>
+      </div>
+
+      <div class="after grid" aria-labelledby="after-title">
+        <div class="after-title"><h3 id="after-title">After the mountain</h3></div>
+        <ol class="steps">
+          <li><span class="n">01</span><h4>Ski day</h4><p>Park City, Deer Valley, Kimball Junction, Jeremy Ranch.</p></li>
+          <li><span class="n">02</span><h4>Text us</h4><p><a href="sms:+14356408439">435-640-8439</a></p><p>Last-minute? Text us — we'll do our best to make it happen.</p></li>
+          <li><span class="n">03</span><h4>Your therapist arrives</h4><p>With a heated table, music, and body products for the skin.</p></li>
+          <li><span class="n">04</span><h4>Full massage time</h4><p>You will always receive your full massage time.</p><p class="draft">[DRAFT: Then sleep well.]</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- THREE WAYS -->
+  <section class="sec" id="ways" aria-labelledby="ways-title">
+    <div class="wrap">
+      <div class="grid">
+        <div class="sec-head">
+          <p class="eyebrow">Three ways to book</p>
+          <h2 id="ways-title">We come to you, <em>or you come to us.</em></h2>
+          <p class="sub">We offer massage therapy to individuals, couples, groups, apres ski, retreats, Sundance guests and more.</p>
+        </div>
+      </div>
+      <div class="ways">
+        <article class="way-main" id="in-room" aria-labelledby="inroom-title">
+          <figure class="ph r-4x5">
+            <span class="ratio">4:5</span>
+            <figcaption><span class="tag">Photo · Therapist arriving</span>Therapist in black scrubs + fleece carrying a table case through a snowy front door; boots on the mat. Candid.</figcaption>
+          </figure>
+          <div class="way">
+            <span class="k">01</span>
+            <h3 id="inroom-title">In-room / <em>in-home</em></h3>
+            <p>Our outcall massage service brings the massage to your hotel room, home or condo.</p>
+            <p class="trust">You will always receive your full massage time.</p>
+            <p class="area">$40 travel fee per therapist covers Park City, Deer Valley, Kimball Junction and Jeremy Ranch. Heber, Midway, Kamas, Sundance or Salt Lake: ask for a quote. Paid parking/valet added at cost.</p>
+            <p class="from">60 min from <b>$150</b> + travel · <a href="#expect">What to expect</a></p>
+          </div>
+        </article>
+        <div class="way-side">
+          <article class="way" aria-labelledby="studio-way-title">
+            <span class="k">02</span>
+            <h3 id="studio-way-title">At the <em>studio</em></h3>
+            <p>Inside Silver Mountain Sports Club &amp; Spa, Prospector Square — 2080 Gold Dust Ln, Ste B.</p>
+            <p class="from">60 min from <b>$120</b> · <a href="#studio">The studio</a></p>
+          </article>
+          <article class="way" id="groups" aria-labelledby="groups-title">
+            <span class="k">03</span>
+            <h3 id="groups-title">Groups &amp; <em>corporate</em></h3>
+            <p>If you are booking massages for more than one guest, we frequently handle large corporate groups and would be happy to discuss something that can work for you.</p>
+            <figure class="ph soft r-16x9" style="margin:6px 0 18px">
+              <span class="ratio">16:9</span>
+              <figcaption><span class="tag">Photo · Group / corporate</span>Chair + table massage at a lodge/hotel event, candid.</figcaption>
+            </figure>
+            <p class="from"><b>$150</b> per therapist, per hour + travel · <a href="#inquire">Inquire</a></p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TREATMENTS -->
+  <section class="sec band" id="treatments" aria-labelledby="treat-title">
+    <div class="wrap">
+      <div class="strip-head">
+        <div>
+          <p class="eyebrow">Massages</p>
+          <h2 id="treat-title">Treatments</h2>
+        </div>
+        <div class="strip-ctrl">
+          <button type="button" data-dir="-1" aria-label="Scroll treatments left" aria-controls="strip">&larr;</button>
+          <button type="button" data-dir="1" aria-label="Scroll treatments right" aria-controls="strip">&rarr;</button>
+        </div>
+      </div>
+      <ul class="strip" id="strip" tabindex="0" aria-label="Treatments, scrollable list">
+        <li class="card">
+          <div class="panel type"><span>Winter</span></div>
+          <p class="k season-k">Winter · Seasonal</p>
+          <h3>Skiers Performance Massage</h3>
+          <p>Massage and stretching for the muscles you ski with: less soreness, more flexibility and faster recovery between ski days. For experts and beginners alike.</p>
+        </li>
+        <li class="card">
+          <div class="panel type"><span>Release tension</span></div>
+          <p class="k">Release Tension</p>
+          <h3>Deep Tissue</h3>
+          <p>For people experiencing chronic pain or who just like a deeper massage pressure. Trigger points are manipulated to release tension, restoring muscle integrity and overall body balance.</p>
+        </li>
+        <li class="card">
+          <figure class="panel ph r-4x5"><span class="ratio">4:5</span><figcaption><span class="tag">Photo · Hands + hot stones</span>Close detail, warm light.</figcaption></figure>
+          <p class="k">Melt Away Stiffness</p>
+          <h3>Hot Stone Massage</h3>
+          <p>Heated stones transfer warmth deep into your muscles, letting your therapist melt away stiffness for deep relaxation and relief. A favorite after a day on the slopes.</p>
+        </li>
+        <li class="card">
+          <figure class="panel ph wool r-4x5"><span class="ratio">4:5</span><figcaption><span class="tag">Photo · Couples in the great room</span>Two tables side by side in a Deer Valley condo at dusk, fireplace on, skis by the door.</figcaption></figure>
+          <p class="k">Side by Side</p>
+          <h3>Couples Massage</h3>
+          <p>Unwind and relax as you're massaged side by side, each with your own licensed therapist, in the same private room at our spa or in your hotel, condo or rental.</p>
+        </li>
+        <li class="card">
+          <div class="panel type"><span>Relaxation</span></div>
+          <p class="k">Relaxation</p>
+          <h3>Hydrating Swedish Massage</h3>
+          <p>Our Swedish Massage combines firm muscle strokes with kneading of the tissue to work out stress and tension. It is performed utilizing a hydrating lotion to soothe dehydrated skin. You leave relaxed and your skin is moisturized after the treatment.</p>
+        </li>
+      </ul>
+      <p class="also"><b>Also offered:</b> Sports, Prenatal, Thai, Traveler's Back &amp; Neck Relief, Salt &amp; Sugar Scrub, Private Yoga. Each therapist is trained in various modalities of your choice, so if you have something specific in mind, let us know.</p>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="sec pricing" id="pricing" aria-labelledby="price-title">
+    <div class="wrap">
+      <div class="grid">
+        <div class="sec-head">
+          <p class="eyebrow">Pricing</p>
+          <h2 id="price-title">Simple, <em>per massage.</em></h2>
+        </div>
+        <div class="price-wrap">
+          <table class="prices" aria-describedby="price-note">
+            <caption class="sr-only">Massage prices by session type and length</caption>
+            <thead>
+              <tr><th scope="col">Session</th><th scope="col">60 min</th><th scope="col">75 min</th><th scope="col">90 min</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><b>In-Spa</b><span>At our Park City studio, Prospector Square</span></th>
+                <td data-label="60 min">$120</td><td data-label="75 min">$145</td><td data-label="90 min">$170</td>
+              </tr>
+              <tr>
+                <th scope="row"><b>In-Home / In-Room</b><span>We come to your home, condo or hotel (+ $40 travel fee per therapist)</span></th>
+                <td data-label="60 min">$150</td><td data-label="75 min">$175</td><td data-label="90 min">$200</td>
+              </tr>
+              <tr>
+                <th scope="row"><b>Groups &amp; Corporate</b><span>Chair or table massage for events, retreats and offices (+ $40 travel per therapist)</span></th>
+                <td class="span" colspan="3" data-label="Rate">$150 per therapist, per hour</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="price-note" id="price-note">Prices are per massage. In-home and group sessions add a $40 travel fee for each therapist (for example, a couples massage at home with 2 therapists, 60 min: $300 + $80 = $380).</p>
+          <p class="policy">24-hour cancellation policy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT TO EXPECT -->
+  <section class="sec band expect" id="expect" aria-labelledby="expect-title">
+    <div class="wrap">
+      <div class="grid">
+        <div class="expect-head">
+          <p class="eyebrow">In-room / in-home</p>
+          <h2 id="expect-title">What to <em>expect</em></h2>
+          <p>Please let us know ahead of time if you have any allergies to any oils or lotions.</p>
+        </div>
+        <ol class="expect-list">
+          <li><p>The therapist should arrive 5 minutes prior to your scheduled appointment to set up and prepare for your massage treatment.</p></li>
+          <li><p>Prior to your scheduled massage service please make some space in your home, room, or condo for the therapist to set up a massage table.</p></li>
+          <li><p>The therapist will provide a heated table, music, and body products for the skin.</p></li>
+          <li><p>The ski season in Park City can make for some bad weather and nasty roads…</p></li>
+          <li class="key"><p>You will always receive your full massage time if the therapist is late.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDIO + LOCALS -->
+  <section class="sec" aria-label="The studio and our story">
+    <div class="wrap pair">
+      <div id="studio">
+        <p class="eyebrow">The studio</p>
+        <div class="photos">
+          <figure class="ph r-4x5"><span class="ratio">4:5</span><figcaption><span class="tag">Photo · Studio room</span>The Prospector Square treatment room: table, warm lamp, rolled towels, window light, landscape print.</figcaption></figure>
+          <figure class="ph wool r-3x4"><span class="ratio">3:4</span><figcaption><span class="tag">Photo · Tea + lounge</span>Herbal tea and the studio lounge chairs.</figcaption></figure>
+        </div>
+        <h2>Inside Silver Mountain <em>Sports Club &amp; Spa</em></h2>
+        <p>Need to get away and relax? Now and Zen Massage can also customize your massage in the comfort of our Park City Spa Haven. Conveniently nestled away at Silver Mountain Sports Club &amp; Spa, located in Prospector Square. Enjoy a warm cup of herbal tea and some healthy spa snacks while you unwind either before or after your massage.</p>
+        <p class="addr">2080 Gold Dust Ln, Ste B, Park City, UT 84060<span>Inside Silver Mountain Sports Club &amp; Spa, Prospector Square · 9am–10pm daily</span></p>
+      </div>
+      <div id="about">
+        <p class="eyebrow">For locals</p>
+        <div class="portrait">
+          <figure class="ph soft r-4x5"><span class="ratio">4:5</span><figcaption><span class="tag">Photo · Melissa</span>Portrait of Melissa, natural light, outdoors in Park City.</figcaption></figure>
+        </div>
+        <h2>Park City locals <em>since 2009</em></h2>
+        <blockquote class="melissa">
+          <p>Now &amp; Zen Massage is owned and managed by me, Melissa Osterhout. I am a local Park City resident where I live, work and play with my family. Here at Now &amp; Zen, we love what we do, which is to help our clients bodies and minds feel better! … We have been in business serving Park City visitors and local residents since 2009 and truly love what we do.</p>
+        </blockquote>
+        <p class="sig">Melissa Osterhout<small>Owner · Park City resident</small></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="sec band" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="grid">
+        <div class="quotes-head">
+          <p class="eyebrow">Guests</p>
+          <h2 id="reviews-title">In their <em>words</em></h2>
+        </div>
+        <ul class="quotes">
+          <li><blockquote>Our therapists (Lindsey and Kia) were nothing short of awesome!! Nice beds, soft sheets, relaxing music, friendly and really strong hands! We will for sure book every time we visit here!</blockquote><cite>Gabrielle R. · 5/5</cite></li>
+          <li><blockquote>100% fabulous! On time and professional. I would absolutely recommend Now and Zen to all and next time we visit we will be scheduling appointments again.</blockquote><cite>KimAnn B. · 5/5</cite></li>
+          <li><blockquote>Owner moved everything around to accommodate my entire family.</blockquote><cite>TripAdvisor review, Dec 2023</cite></li>
+          <li><blockquote>Thanks to Melissa and Mary for fulfilling our last minute request!</blockquote><cite>Yelp review</cite></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- INQUIRY -->
+  <section class="sec" id="inquire" aria-labelledby="inq-title">
+    <div class="wrap">
+      <div class="grid">
+        <div class="inq-intro">
+          <p class="eyebrow">Inquire</p>
+          <h2 id="inq-title">Send an <em>inquiry</em></h2>
+          <p>Text, call, or send a short note below.</p>
+          <a class="big-num" href="sms:+14356408439">435-640-8439</a>
+          <p><a href="tel:+14356408439">Call</a> · <a href="mailto:info@massagenowandzen.com">info@massagenowandzen.com</a></p>
+          <p class="tiny" id="book">Online booking <span class="soon" title="Online booking coming soon (Vagaro)">soon</span></p>
+        </div>
+        <div class="inq-form">
+          <form id="inq" novalidate>
+            <div class="row">
+              <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+              <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
+            </div>
+            <div class="field"><label for="f-email">Email <span class="opt">(optional)</span></label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+            <fieldset class="field">
+              <legend>What kind</legend>
+              <div class="kinds">
+                <label><input type="radio" name="kind" value="In-room / home" checked><span>In-room / home</span></label>
+                <label><input type="radio" name="kind" value="At the studio"><span>At the studio</span></label>
+                <label><input type="radio" name="kind" value="Couples"><span>Couples</span></label>
+                <label><input type="radio" name="kind" value="Group or corporate"><span>Group or corporate</span></label>
+              </div>
+            </fieldset>
+            <div class="row">
+              <div class="field"><label for="f-date">Date</label><input id="f-date" name="date" type="date"></div>
+              <div class="field"><label for="f-guests">Number of guests</label><input id="f-guests" name="guests" type="number" min="1" value="1" inputmode="numeric"></div>
+            </div>
+            <div class="field"><label for="f-stay">Where are you staying? <span class="opt">(optional)</span></label><input id="f-stay" name="stay" placeholder="Hotel, condo or neighborhood"></div>
+            <div class="field"><label for="f-notes">Notes</label><textarea id="f-notes" name="notes" rows="3"></textarea></div>
+            <div class="submit-row">
+              <button class="btn btn-primary" type="submit">Send inquiry</button>
+            </div>
+            <p class="tiny">Prefer to text? <a href="sms:+14356408439">435-640-8439</a></p>
+          </form>
+          <div class="thanks" id="thanks" role="status" tabindex="-1" hidden>
+            <p class="big">Thanks — Melissa will text you back shortly.</p>
+            <p class="tiny">Prefer to text? <a href="sms:+14356408439">435-640-8439</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div class="f-brand">
+        <a class="logo" href="#top" aria-label="Now &amp; Zen Massage — back to top">
+          <span class="logo-evolved"><span class="enso" aria-hidden="true"></span><span class="wordmark"><b>Now &amp; Zen</b><small>Massage · Park City</small></span></span>
+          <span class="logo-original"><img src="../../shared/brand/logo-horizontal.png" alt="Now &amp; Zen Massage"></span>
+        </a>
+        <p style="margin-top:18px;color:#C7CFCD">Park City locals since 2009.</p>
+      </div>
+      <div class="f-col wide">
+        <h2>Studio</h2>
+        <p>2080 Gold Dust Ln, Ste B<br>Park City, UT 84060<br>Inside Silver Mountain Sports Club &amp; Spa, Prospector Square</p>
+        <p style="margin-top:10px">9am–10pm daily</p>
+      </div>
+      <div class="f-col contact">
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="sms:+14356408439">Text 435-640-8439</a></li>
+          <li><a href="tel:+14356408439">Call 435-640-8439</a></li>
+          <li><a href="mailto:info@massagenowandzen.com">info@massagenowandzen.com</a></li>
+          <li><a href="#book" title="Online booking coming soon (Vagaro)">Book online</a> <span class="soon">soon</span></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://www.facebook.com/nowandzenparkcity/">Facebook</a></li>
+          <li><a href="https://www.yelp.com/biz/now-and-zen-massage-park-city">Yelp</a></li>
+          <li><a href="https://www.tripadvisor.com/Attraction_Review-g57097-d1957488-Reviews-Now_Zen_Massage-Park_City_Utah.html">TripAdvisor</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-base">
+      <span>24-hour cancellation policy.</span>
+      <span>© Now &amp; Zen Massage</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="sticky-bar" aria-label="Quick contact">
+  <a class="btn btn-primary" href="sms:+14356408439">Text</a>
+  <a class="btn btn-quiet" href="tel:+14356408439">Call</a>
+  <a class="btn btn-quiet" href="#inquire">Inquire</a>
+</nav>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  // Season switch
+  var segBtns = document.querySelectorAll('.seg button');
+  function setSeason(s){
+    root.setAttribute('data-season', s);
+    segBtns.forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.season === s)); });
+    document.querySelectorAll('[data-for]').forEach(function(el){ el.hidden = el.getAttribute('data-for') !== s; });
+  }
+  segBtns.forEach(function(b){ b.addEventListener('click', function(){ setSeason(b.dataset.season); }); });
+
+  // Mobile menu
+  var mb = document.querySelector('.menu-btn'), mn = document.getElementById('mobile-nav');
+  mb.addEventListener('click', function(){
+    var open = mb.getAttribute('aria-expanded') === 'true';
+    mb.setAttribute('aria-expanded', String(!open)); mb.textContent = open ? 'Menu' : 'Close'; mn.hidden = open;
+  });
+  mn.addEventListener('click', function(e){ if (e.target.closest('a')) { mb.setAttribute('aria-expanded','false'); mb.textContent='Menu'; mn.hidden = true; } });
+
+  // Treatments strip controls
+  var strip = document.getElementById('strip'), ctrls = document.querySelectorAll('.strip-ctrl button');
+  function upd(){
+    var max = strip.scrollWidth - strip.clientWidth - 2;
+    ctrls[0].disabled = strip.scrollLeft <= 2; ctrls[1].disabled = strip.scrollLeft >= max;
+  }
+  ctrls.forEach(function(b){ b.addEventListener('click', function(){
+    var card = strip.querySelector('.card'); var step = card ? card.getBoundingClientRect().width + 24 : 320;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    strip.scrollBy({left: step * Number(b.dataset.dir), behavior: reduce ? 'auto' : 'smooth'});
+  }); });
+  strip.addEventListener('scroll', upd, {passive:true}); window.addEventListener('resize', upd); upd();
+
+  // Inquiry form (no backend)
+  var form = document.getElementById('inq'), thanks = document.getElementById('thanks');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    form.hidden = true; thanks.hidden = false; thanks.focus();
+  });
+})();
+</script>
+<script src="../../shared/board.js"></script>
+</body>
+</html>

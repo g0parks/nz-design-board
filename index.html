@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Now &amp; Zen Massage — Design Board, Round 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F6F2EA; --ink:#2B2723; --muted:#6F675E; --line:#DDD4C6; --card:#FFFDF9; --accent:#8A6A3F;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{background:var(--paper);color:var(--ink);font:400 16px/1.6 Figtree,ui-sans-serif,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1320px;margin:0 auto;padding:0 28px}
+  header.top{padding:56px 0 28px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:end;border-bottom:1px solid var(--line)}
+  .enso{width:64px;height:62px;background:#A9A85A;-webkit-mask:url(shared/brand/enso-mask.png) center/contain no-repeat;mask:url(shared/brand/enso-mask.png) center/contain no-repeat}
+  h1{font:300 clamp(34px,4.4vw,56px)/1.05 Fraunces,serif;margin:0;letter-spacing:-.01em}
+  .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+  .intro{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;padding:32px 0 8px}
+  .intro p{margin:0 0 12px;max-width:62ch}
+  .decide{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+  .decide h2{font:400 20px/1.2 Fraunces,serif;margin:0 0 10px}
+  .decide ol{margin:0;padding-left:20px}
+  .decide li{margin:0 0 6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:28px;padding:36px 0 24px}
+  .concept{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease, box-shadow .25s ease}
+  .concept:hover{transform:translateY(-2px);box-shadow:0 14px 34px -18px rgba(43,39,35,.35)}
+  .thumb{position:relative;display:block;aspect-ratio:16/11;overflow:hidden;background:#eee;border-bottom:1px solid var(--line)}
+  .thumb iframe{position:absolute;top:0;left:0;width:1440px;height:990px;border:0;transform-origin:0 0;pointer-events:none}
+  .thumb::after{content:"";position:absolute;inset:0}
+  .meta{padding:18px 20px 20px;display:grid;gap:10px}
+  .meta .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  .meta h3{font:400 26px/1.1 Fraunces,serif;margin:0}
+  .num{font-size:12px;letter-spacing:.14em;color:var(--muted)}
+  .meta p{margin:0;color:var(--muted);font-size:15px}
+  .sw{display:flex;gap:6px}
+  .sw span{width:26px;height:26px;border-radius:50%;border:1px solid rgba(0,0,0,.08)}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tags span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
+  .links{display:flex;gap:14px;font-size:14px;font-weight:600}
+  .links a{text-decoration:none;border-bottom:1px solid currentColor}
+  .links a.go{color:var(--accent)}
+  footer{border-top:1px solid var(--line);padding:24px 0 48px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  @media (max-width:860px){.intro{grid-template-columns:1fr}.grid{grid-template-columns:1fr}header.top{grid-template-columns:1fr}}
+  @media (prefers-reduced-motion:reduce){.concept{transition:none}}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="enso" aria-hidden="true"></div>
+    <div>
+      <p class="kicker">Now &amp; Zen Massage · Park City · Design board, round 1</p>
+      <h1>Five directions for the new homepage</h1>
+    </div>
+  </header>
+
+  <section class="intro">
+    <div>
+      <p>Same words, same prices, five different looks. Each page uses your current site copy with a few small, deliberate edits. It speaks first to visitors staying in condos and hotels, then gives Park City locals a clear reason to come in.</p>
+      <p>Photos are placeholders. Each grey block describes the shot it needs, so together they make a shot list. Buttons and the form are mockups only and don't send anything yet.</p>
+      <p>Use the little bar at the bottom-left of each page to switch between the <strong>original logo</strong> and an <strong>evolved</strong> version, or to jump to the next concept.</p>
+    </div>
+    <aside class="decide">
+      <h2>What we're deciding this round</h2>
+      <ol>
+        <li>Which overall feel is most <em>you</em>? (Pick one or two to blend.)</li>
+        <li>Keep the current logo as-is, or refresh it around the enso circle?</li>
+        <li>Booking: text/call first, with a short request form. Does that match how you work?</li>
+        <li>Anything that feels off, missing, or not like Now &amp; Zen.</li>
+      </ol>
+    </aside>
+  </section>
+
+  <main class="grid" id="concepts"></main>
+
+  <footer>
+    <span>Draft for review. Not a live site, not indexed by search engines.</span>
+    <span>Prepared by Parker Brand · October 2026</span>
+  </footer>
+</div>
+
+<script>
+  const CONCEPTS = [
+    { n:"01", slug:"01-alpenglow", name:"Alpenglow",
+      line:"Dusk light on the peaks. Editorial and romantic, with a split hero and a booking card that asks where you'd like your massage.",
+      sw:["#FBF4EC","#E9A57E","#D9A0A0","#3E3346"], tags:["Editorial serif","Split hero","Evolved logo"] },
+    { n:"02", slug:"02-aspen-sage", name:"Aspen & Sage",
+      line:"Built from your current logo colors. Light, boutique and friendly, with a photo mosaic and tabs for studio, in-room and groups.",
+      sw:["#FAF7F0","#BEBE5F","#E2B74F","#D27D2A"], tags:["Current logo","Light & boutique","Closest to today"] },
+    { n:"03", slug:"03-hearth-stone", name:"Hearth & Stone",
+      line:"Après-ski by the fire. Terracotta and stone, and the menu and prices are the star, set out like a lodge menu card.",
+      sw:["#F3E9DC","#B9603A","#D99A5B","#3A2A22"], tags:["Menu-led","Warm & cozy","Evolved logo"] },
+    { n:"04", slug:"04-snowmelt", name:"Snowmelt",
+      line:"Fresh snow and fog in the pines. Quiet and Scandinavian, leading with ski recovery and the after-the-mountain routine.",
+      sw:["#F7F7F3","#ECE5D8","#BFCDD4","#8E9A6E"], tags:["Airy & minimal","Ski recovery","Evolved logo"] },
+    { n:"05", slug:"05-lantern", name:"Lantern",
+      line:"Evening in the spruce, a warm window in the snow. Dark and calm, built around \"last-minute? Text us.\"",
+      sw:["#17241F","#5F7458","#E2A954","#EFE6D6"], tags:["Dark & cinematic","Last-minute","Most different"] }
+  ];
+  const grid = document.getElementById("concepts");
+  grid.innerHTML = CONCEPTS.map(c => `
+    <article class="concept">
+      <a class="thumb" href="concepts/${c.slug}/index.html" aria-label="Open concept ${c.n}, ${c.name}">
+        <iframe src="concepts/${c.slug}/index.html?chrome=0" title="${c.name} preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+      </a>
+      <div class="meta">
+        <div class="row"><h3>${c.name}</h3><span class="num">CONCEPT ${c.n}</span></div>
+        <p>${c.line}</p>
+        <div class="row">
+          <div class="sw">${c.sw.map(h=>`<span style="background:${h}" title="${h}"></span>`).join("")}</div>
+          <div class="links"><a class="go" href="concepts/${c.slug}/index.html">Open</a><a href="concepts/${c.slug}/index.html?logo=original">Original logo</a></div>
+        </div>
+        <div class="tags">${c.tags.map(t=>`<span>${t}</span>`).join("")}</div>
+      </div>
+    </article>`).join("");
+  function fit(){
+    document.querySelectorAll(".thumb").forEach(t=>{
+      const f=t.querySelector("iframe"); f.style.transform=`scale(${t.clientWidth/1440})`;
+    });
+  }
+  addEventListener("resize", fit); fit();
+</script>
+</body>
+</html>
